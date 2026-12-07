@@ -13,7 +13,7 @@ public class constructor {
     s1.marks[1]=98;
     s1.marks[2]=80;
     
-     student s2= new student(s1); //copy    
+     student s2= new student(s1); //copy
      s2.password="xyz";
      s1.marks[2]=100;
      for(int i=0; i<3; i++){
@@ -40,7 +40,7 @@ class student{
     //  }
 
      //deep copy constarutor
-     student(student s1){
+     student(student1 s1){
         marks=new int[3];
         this.name=s1.name;
         this.roll=s1.roll;

@@ -1,20 +1,32 @@
+
 public class static1 {
+
     public static void main(String[] args) {
-        student s1=new  student();
-        s1.schoolName="mvc";
 
-        student s2=new student();
-       System.out.println(s2.schoolName);
+        student1 s1 = new student1();
 
-       student s3= new  student();
-        s3.schoolName="abc";
-        
+        s1.schoolName = "mvc";
+
+        student1 s2 = new student1();
+
+        System.out.println(s2.schoolName);
+
+        student1 s3 = new student1();
+
+        s3.schoolName = "abc";
+
+        System.out.println(s1.schoolName);
+        System.out.println(s2.schoolName);
+        System.out.println(s3.schoolName);
     }
-    
 }
-class student{
-    static int returnPercentage(int math, int phy, int che){
-        return (math+phy+che)/3;
+
+class student1 {
+
+    public int[] marks;
+
+    static int returnPercentage(int math, int phy, int che) {
+        return (math + phy + che) / 3;
     }
 
     String name;
@@ -22,12 +34,12 @@ class student{
 
     static String schoolName;
 
-    void setName(String name){
-        this.name=name;
-
+    void setName(String name) {
+        this.name = name;
     }
-    String getName(){
-        return this.name;
 
+    String getName() {
+        return this.name;
     }
 }
+
